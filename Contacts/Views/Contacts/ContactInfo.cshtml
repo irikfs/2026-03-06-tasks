@@ -1,0 +1,26 @@
+﻿@model Contact
+
+<div class="details-container">
+
+    <div class="details-card">
+
+        <img src="~/img/@(Model.ID).jpg" class="avatar-large">
+
+        <h2>@Model.FirstName @Model.Lastname</h2>
+        <div class="info">
+            <p><strong>Phone:</strong> @Model.PhoneNumber</p>
+
+            @if (Model.Email != null) {
+                <p><strong>Email:</strong> @Model.Email</p>
+            }
+
+            @if (Model.Website != null) {
+                <p><strong>Website:</strong> @Model.Website</p>
+            }
+        </div>
+
+        <a asp-controller="Contacts" asp-action="ContactCards" class="back">← Back</a>
+
+    </div>
+
+</div>

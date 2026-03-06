@@ -1,0 +1,9 @@
+﻿@model Contact
+
+<a asp-controller="Contacts" asp-action="ContactInfo" asp-route-id="@Model.ID" class="card">
+    <img src="~/img/@(Model.ID).jpg" class="avatar">
+
+    <div class="card-body">
+        <h3>@Model.FirstName @Model.Lastname</h3>
+    </div>
+</a>
