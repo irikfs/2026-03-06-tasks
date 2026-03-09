@@ -18,16 +18,16 @@ build_property.GenerateRazorMetadataSourceChecksumAttributes =
 build_property.MSBuildProjectDirectory = /Users/betik/Projects/Contacts/Contacts
 build_property._RazorSourceGeneratorDebug = 
 
+[/Users/betik/Projects/Contacts/Contacts/Views/Contacts/AddContact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29udGFjdHMvQWRkQ29udGFjdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
 [/Users/betik/Projects/Contacts/Contacts/Views/Contacts/ContactCards.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29udGFjdHMvQ29udGFjdENhcmRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
 [/Users/betik/Projects/Contacts/Contacts/Views/Contacts/ContactInfo.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29udGFjdHMvQ29udGFjdEluZm8uY3NodG1s
-build_metadata.AdditionalFiles.CssScope = 
-
-[/Users/betik/Projects/Contacts/Contacts/Views/Home/Index.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
 [/Users/betik/Projects/Contacts/Contacts/Views/Partials/_ContactPartial.cshtml]

@@ -10,6 +10,26 @@
     margin-bottom: 80px;
 }
 
+.add-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    text-decoration: none;
+
+    bottom: 40px;
+    right: 40px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background: #4a6cf7;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
 .container {
     max-width: 1100px;
     margin: auto;

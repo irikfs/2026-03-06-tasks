@@ -1,0 +1,43 @@
+﻿@model Contact
+
+@{
+    ViewBag.Title = "Add";
+}
+
+@section CssLink {
+    <link rel="stylesheet" href="~/css/addContact.css">
+}
+
+
+<div class="form-card">
+
+    <img id="preview" class="profile-preview" src="https://via.placeholder.com/100">
+
+    <h2>Add Contact</h2>
+
+    <form asp-action="AddContact" method="post" enctype="multipart/form-data">
+        <input asp-for="ProfilePicture" class="file-input" type="file" accept="image/*" onchange="previewImage(event)">
+        <span asp-validation-for="ProfilePicture" class="validation-error"></span>
+
+        <input asp-for="FirstName" placeholder="First Name">
+        <span asp-validation-for="FirstName" class="validation-error"></span>
+
+        <input asp-for="Lastname" type="text" placeholder="Last Name">
+        <span asp-validation-for="Lastname" class="validation-error"></span>
+
+        <input asp-for="PhoneNumber" type="tel" placeholder="Phone Number">
+        <span asp-validation-for="PhoneNumber" class="validation-error"></span>
+
+        <input asp-for="Email" type="email" placeholder="Email (optional)">
+        <span asp-validation-for="Email" class="validation-error"></span>
+
+        <input asp-for="Website" type="url" placeholder="Website (optional)">
+        <span asp-validation-for="Website" class="validation-error"></span>
+
+        <button type="submit">Add Contact</button>
+    </form>
+
+    <a asp-controller="Contacts" asp-action="ContactCards" class="back">← Back</a>
+
+    <script src="~/js/addContact.js"></script>
+</div>

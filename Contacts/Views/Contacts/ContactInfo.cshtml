@@ -1,4 +1,12 @@
-﻿@model Contact
+﻿@{
+    ViewBag.Title = "Info";
+}
+
+@section CssLink {
+    <link rel="stylesheet" href="~/css/contactCards.css">
+}
+
+@model Contact
 
 <div class="details-container">
 
@@ -10,11 +18,13 @@
         <div class="info">
             <p><strong>Phone:</strong> @Model.PhoneNumber</p>
 
-            @if (Model.Email != null) {
+            @if (Model.Email != null)
+            {
                 <p><strong>Email:</strong> @Model.Email</p>
             }
 
-            @if (Model.Website != null) {
+            @if (Model.Website != null)
+            {
                 <p><strong>Website:</strong> @Model.Website</p>
             }
         </div>

@@ -16,9 +16,11 @@
     <Folder Include="Views\Contacts\" />
     <Folder Include="wwwroot\img\" />
     <Folder Include="Views\Partials\" />
+    <Folder Include="Repositories\" />
   </ItemGroup>
   <ItemGroup>
     <None Remove="Views\Contacts\" />
     <None Remove="Views\Partials\" />
+    <None Remove="Repositories\" />
   </ItemGroup>
 </Project>

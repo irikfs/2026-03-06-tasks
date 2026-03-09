@@ -4,39 +4,52 @@ using System.Linq;
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
 using Contacts.Models;
+using Contacts.Repositories;
 
 namespace Contacts.Controllers;
 
 public class ContactsController : Controller {
-    List<Contact> contactsList;
-
-    public ContactsController() {
-        contactsList = new() {
-            new Contact() { ID = 1, FirstName = "John", Lastname = "Smith", PhoneNumber = "+1 555 123 456",
-                            Email = "john.smith@email.com", Website = "www.johnsmith.dev" },
-            new Contact() { ID = 2, FirstName = "Emma", Lastname = "Johnson", PhoneNumber = "+1 555 654 982",
-                            Email = "emma.johnson@email.com" },
-            new Contact() { ID = 3, FirstName = "Michael", Lastname = "Brown", PhoneNumber = "+1 555 222 789",
-                            Website = "www.michaelbrown.org" },
-            new Contact() { ID = 4, FirstName = "Olivia", Lastname = "Davis", PhoneNumber = "+1 555 777 321",
-                            Email = "olivia.davis@email.com", Website = "www.oliviadavis.com" },
-            new Contact() { ID = 5, FirstName = "Daniel", Lastname = "Wilson", PhoneNumber = "+1 555 999 111"},
-            new Contact() { ID = 6, FirstName = "Sophia", Lastname = "Taylor", PhoneNumber = "sophia.taylor@email.com",
-                            Email = "john.smith@email.com", Website = "www.johnsmith.dev" }
-        };
-    }
+    
 
     public IActionResult ContactCards() {
-        return View(contactsList);
+        return View(ContactRepository.GetContacts());
     }
 
     public IActionResult ContactInfo(int id) {
-        Contact? contact = contactsList.FirstOrDefault(c => c.ID.Equals(id));
+        Contact? contact = ContactRepository.GetContacts().FirstOrDefault(c => c.ID.Equals(id));
 
         if (contact == null)
-            return RedirectToAction("ContactCards", contactsList);
+            return RedirectToAction("ContactCards", ContactRepository.GetContacts());
 
         return View(contact);
+    }
+
+    [HttpGet]
+    public IActionResult AddContact() {
+        return View();
+    }
+
+    [HttpPost]
+    public async Task<IActionResult> AddContact(Contact contact) {
+        if (!ModelState.IsValid) {
+            return View(contact);
+        }
+
+        if (contact.ProfilePicture != null) {
+            string uploadsFolder = Path.Combine(Directory.GetCurrentDirectory(), "wwwroot/img");
+            string fileName = contact.ID.ToString() + Path.GetExtension(contact.ProfilePicture.FileName);
+            string filePath = Path.Combine(uploadsFolder, fileName);
+
+            using (var stream = new FileStream(filePath, FileMode.Create)) {
+                await contact.ProfilePicture.CopyToAsync(stream);
+            }
+
+            contact.ProfilePicturePath = "~/img/" + fileName;
+        }
+
+        ContactRepository.AddContact(contact);
+
+        return RedirectToAction("ContactCards");
     }
 }
 

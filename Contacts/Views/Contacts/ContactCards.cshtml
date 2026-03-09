@@ -1,14 +1,23 @@
-﻿@model List<Contact>
+﻿@{
+    ViewBag.Title = "Home";
+}
+
+@section CssLink {
+    <link rel="stylesheet" href="~/css/contactCards.css">
+}
+
+@model List<Contact>
 
 <div class="container">
 
     <h1 class="title">Contacts</h1>
 
     <div class="grid">
-
-        @foreach (Contact contact in Model) {
+        @foreach (Contact contact in Model)
+        {
             @await Html.PartialAsync("../Partials/_ContactPartial", contact);
         }
-
     </div>
+
+    <a class="add-btn" asp-action="AddContact">+</a>
 </div>

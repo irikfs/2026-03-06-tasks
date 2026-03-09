@@ -28,3 +28,4 @@
 /Users/betik/Projects/Contacts/Contacts/obj/Debug/net8.0/Contacts.pdb
 /Users/betik/Projects/Contacts/Contacts/obj/Debug/net8.0/Contacts.genruntimeconfig.cache
 /Users/betik/Projects/Contacts/Contacts/obj/Debug/net8.0/ref/Contacts.dll
+/Users/betik/Projects/Contacts/Contacts/obj/Debug/net8.0/Contacts.sourcelink.json

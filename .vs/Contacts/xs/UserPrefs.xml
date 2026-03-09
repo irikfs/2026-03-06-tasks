@@ -1,4 +1,45 @@
 ﻿<Properties StartupConfiguration="{98D2341E-5257-4C6C-92D2-4798C212E097}|http">
   <MultiItemStartupConfigurations />
-  <MonoDevelop.Ide.ItemProperties.Contacts FirstBuild="True" />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Contacts PreferredExecutionTarget="/Applications/Firefox.app" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="Contacts/Views/Contacts/AddContact.cshtml">
+    <Files>
+      <File FileName="Contacts/Views/Shared/_Layout.cshtml" Line="5" Column="45" />
+      <File FileName="Contacts/Models/Contact.cs" Line="35" Column="24" />
+      <File FileName="Contacts/Repositories/ContactRepository.cs" Line="25" Column="42" />
+      <File FileName="Contacts/Controllers/ContactsController.cs" Line="42" Column="2" />
+      <File FileName="Contacts/Views/Contacts/ContactCards.cshtml" Line="5" Column="1" />
+      <File FileName="Contacts/Program.cs" />
+      <File FileName="Contacts/Views/Contacts/ContactInfo.cshtml" Line="32" Column="9" />
+      <File FileName="Contacts/Views/Contacts/Index.cshtml" Line="22" Column="73" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="Contacts">
+            <Node name="Contacts">
+              <Node name="Controllers" expanded="True" />
+              <Node name="Repositories" expanded="True" />
+              <Node name="Views">
+                <Node name="Contacts">
+                  <Node name="AddContact.cshtml" selected="True" />
+                </Node>
+                <Node name="Partials" expanded="True" />
+              </Node>
+              <Node name="wwwroot">
+                <Node name="css" expanded="True" />
+              </Node>
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+      <Pad Id="MonoDevelop.Debugger.WatchPad">
+        <State />
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
 </Properties>

@@ -5,8 +5,12 @@
       "PackagePath": "staticwebassets/Contacts.bundle.scp.css"
     },
     {
-      "Id": "/Users/betik/Projects/Contacts/Contacts/wwwroot/css/style.css",
-      "PackagePath": "staticwebassets/css/style.css"
+      "Id": "/Users/betik/Projects/Contacts/Contacts/wwwroot/css/addContact.css",
+      "PackagePath": "staticwebassets/css/addContact.css"
+    },
+    {
+      "Id": "/Users/betik/Projects/Contacts/Contacts/wwwroot/css/contactCards.css",
+      "PackagePath": "staticwebassets/css/contactCards.css"
     },
     {
       "Id": "/Users/betik/Projects/Contacts/Contacts/wwwroot/favicon.ico",
@@ -37,8 +41,20 @@
       "PackagePath": "staticwebassets/img/6.jpg"
     },
     {
-      "Id": "/Users/betik/Projects/Contacts/Contacts/wwwroot/js/site.js",
-      "PackagePath": "staticwebassets/js/site.js"
+      "Id": "/Users/betik/Projects/Contacts/Contacts/wwwroot/img/7.jpg",
+      "PackagePath": "staticwebassets/img/7.jpg"
+    },
+    {
+      "Id": "/Users/betik/Projects/Contacts/Contacts/wwwroot/img/9.jpg",
+      "PackagePath": "staticwebassets/img/9.jpg"
+    },
+    {
+      "Id": "/Users/betik/Projects/Contacts/Contacts/wwwroot/img/default_pp.jpg",
+      "PackagePath": "staticwebassets/img/default_pp.jpg"
+    },
+    {
+      "Id": "/Users/betik/Projects/Contacts/Contacts/wwwroot/js/addContact.js",
+      "PackagePath": "staticwebassets/js/addContact.js"
     },
     {
       "Id": "/Users/betik/Projects/Contacts/Contacts/wwwroot/lib/bootstrap/LICENSE",
