@@ -1,0 +1,16 @@
+﻿@model Contact
+
+@{
+    ViewBag.Title = "Edit";
+    ViewBag.Action = "EditContact";
+    ViewBag.FormTitle = "Edit Contact";
+    ViewBag.SubmitText = "Save changes";
+    ViewBag.View = "ContactInfo";
+}
+
+@section CssLink {
+    <link rel="stylesheet" href="~/css/addContact.css">
+}
+
+@await Html.PartialAsync("../Partials/_ContactFormPartial", Model)
+

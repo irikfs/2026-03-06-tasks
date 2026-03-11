@@ -2,15 +2,17 @@
     ViewBag.Title = "Home";
 }
 
-@section CssLink {
-    <link rel="stylesheet" href="~/css/contactCards.css">
-}
-
 @model List<Contact>
 
 <div class="container">
 
-    <h1 class="title">Contacts</h1>
+    <a asp-action="ContactCards" class="title">Contacts</a>
+
+    <form method="get" asp-action="ContactCards" class="search-form">
+        <input type="text" name="searchTerm" placeholder="Search contacts..."
+               class="search-input" value="@ViewBag.SearchTerm"/>
+        <button type="submit" class="search-btn">Search</button>
+    </form>
 
     <div class="grid">
         @foreach (Contact contact in Model)

@@ -30,12 +30,20 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29udGFjdHMvQ29udGFjdEluZm8uY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/betik/Projects/Contacts/Contacts/Views/Partials/_ContactPartial.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUGFydGlhbHMvX0NvbnRhY3RQYXJ0aWFsLmNzaHRtbA==
+[/Users/betik/Projects/Contacts/Contacts/Views/Contacts/ContactNotFound.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29udGFjdHMvQ29udGFjdE5vdEZvdW5kLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/betik/Projects/Contacts/Contacts/Views/Shared/Error.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
+[/Users/betik/Projects/Contacts/Contacts/Views/Contacts/EditContact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29udGFjdHMvRWRpdENvbnRhY3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/betik/Projects/Contacts/Contacts/Views/Partials/_ContactFormPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUGFydGlhbHMvX0NvbnRhY3RGb3JtUGFydGlhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/betik/Projects/Contacts/Contacts/Views/Partials/_ContactPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUGFydGlhbHMvX0NvbnRhY3RQYXJ0aWFsLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
 [/Users/betik/Projects/Contacts/Contacts/Views/Shared/_ValidationScriptsPartial.cshtml]

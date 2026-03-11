@@ -10,6 +10,11 @@
   <ItemGroup>
     <Content Remove="wwwroot\css\" />
     <Content Remove="wwwroot\img\" />
+    <Content Remove="wwwroot\img\4.jpg" />
+    <Content Remove="wwwroot\img\5.jpg" />
+    <Content Remove="wwwroot\img\2.jpg" />
+    <Content Remove="wwwroot\img\3.jpg" />
+    <Content Remove="wwwroot\img\1.jpg" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="wwwroot\css\" />

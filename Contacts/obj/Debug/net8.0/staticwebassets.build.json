@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "fOEGhyOhgy5qXLMBVJYuXSFf6WkoF6DUIxuuO5z1bwc=",
+  "Hash": "0rbtYfysNCCrPoFTyjauMVhp8LZH/X0HTbBd8dB2R3g=",
   "Source": "Contacts",
   "BasePath": "_content/Contacts",
   "Mode": "Default",
@@ -93,6 +93,25 @@
       "OriginalItemSpec": "wwwroot/css/contactCards.css"
     },
     {
+      "Identity": "/Users/betik/Projects/Contacts/Contacts/wwwroot/css/contactInfo.css",
+      "SourceId": "Contacts",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/betik/Projects/Contacts/Contacts/wwwroot/",
+      "BasePath": "_content/Contacts",
+      "RelativePath": "css/contactInfo.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/css/contactInfo.css"
+    },
+    {
       "Identity": "/Users/betik/Projects/Contacts/Contacts/wwwroot/favicon.ico",
       "SourceId": "Contacts",
       "SourceType": "Discovered",
@@ -112,12 +131,12 @@
       "OriginalItemSpec": "wwwroot/favicon.ico"
     },
     {
-      "Identity": "/Users/betik/Projects/Contacts/Contacts/wwwroot/img/1.jpg",
+      "Identity": "/Users/betik/Projects/Contacts/Contacts/wwwroot/image_archive/1.jpg",
       "SourceId": "Contacts",
       "SourceType": "Discovered",
       "ContentRoot": "/Users/betik/Projects/Contacts/Contacts/wwwroot/",
       "BasePath": "_content/Contacts",
-      "RelativePath": "img/1.jpg",
+      "RelativePath": "image_archive/1.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -128,15 +147,15 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/img/1.jpg"
+      "OriginalItemSpec": "wwwroot/image_archive/1.jpg"
     },
     {
-      "Identity": "/Users/betik/Projects/Contacts/Contacts/wwwroot/img/2.jpg",
+      "Identity": "/Users/betik/Projects/Contacts/Contacts/wwwroot/image_archive/2.jpg",
       "SourceId": "Contacts",
       "SourceType": "Discovered",
       "ContentRoot": "/Users/betik/Projects/Contacts/Contacts/wwwroot/",
       "BasePath": "_content/Contacts",
-      "RelativePath": "img/2.jpg",
+      "RelativePath": "image_archive/2.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -147,15 +166,15 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/img/2.jpg"
+      "OriginalItemSpec": "wwwroot/image_archive/2.jpg"
     },
     {
-      "Identity": "/Users/betik/Projects/Contacts/Contacts/wwwroot/img/3.jpg",
+      "Identity": "/Users/betik/Projects/Contacts/Contacts/wwwroot/image_archive/3.jpg",
       "SourceId": "Contacts",
       "SourceType": "Discovered",
       "ContentRoot": "/Users/betik/Projects/Contacts/Contacts/wwwroot/",
       "BasePath": "_content/Contacts",
-      "RelativePath": "img/3.jpg",
+      "RelativePath": "image_archive/3.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -166,15 +185,15 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/img/3.jpg"
+      "OriginalItemSpec": "wwwroot/image_archive/3.jpg"
     },
     {
-      "Identity": "/Users/betik/Projects/Contacts/Contacts/wwwroot/img/4.jpg",
+      "Identity": "/Users/betik/Projects/Contacts/Contacts/wwwroot/image_archive/4.jpg",
       "SourceId": "Contacts",
       "SourceType": "Discovered",
       "ContentRoot": "/Users/betik/Projects/Contacts/Contacts/wwwroot/",
       "BasePath": "_content/Contacts",
-      "RelativePath": "img/4.jpg",
+      "RelativePath": "image_archive/4.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -185,15 +204,15 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/img/4.jpg"
+      "OriginalItemSpec": "wwwroot/image_archive/4.jpg"
     },
     {
-      "Identity": "/Users/betik/Projects/Contacts/Contacts/wwwroot/img/5.jpg",
+      "Identity": "/Users/betik/Projects/Contacts/Contacts/wwwroot/image_archive/5.jpg",
       "SourceId": "Contacts",
       "SourceType": "Discovered",
       "ContentRoot": "/Users/betik/Projects/Contacts/Contacts/wwwroot/",
       "BasePath": "_content/Contacts",
-      "RelativePath": "img/5.jpg",
+      "RelativePath": "image_archive/5.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -204,7 +223,26 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/img/5.jpg"
+      "OriginalItemSpec": "wwwroot/image_archive/5.jpg"
+    },
+    {
+      "Identity": "/Users/betik/Projects/Contacts/Contacts/wwwroot/image_archive/6.jpg",
+      "SourceId": "Contacts",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/betik/Projects/Contacts/Contacts/wwwroot/",
+      "BasePath": "_content/Contacts",
+      "RelativePath": "image_archive/6.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/image_archive/6.jpg"
     },
     {
       "Identity": "/Users/betik/Projects/Contacts/Contacts/wwwroot/img/6.jpg",
@@ -224,44 +262,6 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot/img/6.jpg"
-    },
-    {
-      "Identity": "/Users/betik/Projects/Contacts/Contacts/wwwroot/img/7.jpg",
-      "SourceId": "Contacts",
-      "SourceType": "Discovered",
-      "ContentRoot": "/Users/betik/Projects/Contacts/Contacts/wwwroot/",
-      "BasePath": "_content/Contacts",
-      "RelativePath": "img/7.jpg",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
-      "AssetMergeSource": "",
-      "RelatedAsset": "",
-      "AssetTraitName": "",
-      "AssetTraitValue": "",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/img/7.jpg"
-    },
-    {
-      "Identity": "/Users/betik/Projects/Contacts/Contacts/wwwroot/img/9.jpg",
-      "SourceId": "Contacts",
-      "SourceType": "Discovered",
-      "ContentRoot": "/Users/betik/Projects/Contacts/Contacts/wwwroot/",
-      "BasePath": "_content/Contacts",
-      "RelativePath": "img/9.jpg",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
-      "AssetMergeSource": "",
-      "RelatedAsset": "",
-      "AssetTraitName": "",
-      "AssetTraitValue": "",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/img/9.jpg"
     },
     {
       "Identity": "/Users/betik/Projects/Contacts/Contacts/wwwroot/img/default_pp.jpg",

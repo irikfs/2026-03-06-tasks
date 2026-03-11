@@ -1,0 +1,30 @@
+﻿.actions {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+}
+
+.edit-btn {
+    background-color: #3498db;
+}
+
+    .edit-btn:hover {
+        background-color: #2980b9;
+    }
+
+.delete-btn {
+    background-color: #e74c3c;
+}
+
+    .delete-btn:hover {
+        background-color: #c0392b;
+    }

@@ -3,7 +3,7 @@
 }
 
 @section CssLink {
-    <link rel="stylesheet" href="~/css/contactCards.css">
+    <link rel="stylesheet" href="~/css/contactInfo.css">
 }
 
 @model Contact
@@ -12,11 +12,11 @@
 
     <div class="details-card">
 
-        <img src="~/img/@(Model.ID).jpg" class="avatar-large">
+        <img src="@(Url.Content(Model.ProfilePicturePath) ?? "~/img/default_pp.jpg")" class="avatar-large" asp-append-version="true">
 
         <h2>@Model.FirstName @Model.Lastname</h2>
         <div class="info">
-            <p><strong>Phone:</strong> @Model.PhoneNumber</p>
+            <p><strong>Phone:</strong> @Model.NormalizedPhone</p>
 
             @if (Model.Email != null)
             {
@@ -27,6 +27,18 @@
             {
                 <p><strong>Website:</strong> @Model.Website</p>
             }
+        </div>
+
+        <div class="actions">
+            <a asp-controller="Contacts"
+               asp-action="EditContact"
+               asp-route-id="@Model.ID"
+               class="btn edit-btn">Edit</a>
+
+            <a asp-controller="Contacts"
+               asp-action="Delete"
+               asp-route-id="@Model.ID"
+               class="btn delete-btn">Delete</a>
         </div>
 
         <a asp-controller="Contacts" asp-action="ContactCards" class="back">← Back</a>
